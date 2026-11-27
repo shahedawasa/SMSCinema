@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35731.53
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "movie2", "movie2.vbproj", "{1061A643-DD8C-4117-B791-50394648D3CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1061A643-DD8C-4117-B791-50394648D3CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1061A643-DD8C-4117-B791-50394648D3CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1061A643-DD8C-4117-B791-50394648D3CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1061A643-DD8C-4117-B791-50394648D3CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0EDAAF5A-266F-45D1-A0CB-5872F3F3E207}
+	EndGlobalSection
+EndGlobal
